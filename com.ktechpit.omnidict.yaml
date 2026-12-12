@@ -28,8 +28,8 @@ modules:
     sources:
       - type: git
         url: https://github.com/keshavbhatt/omnidict.git
-        tag: v1.2.0
-        commit: 8b37f524994f65453bdb312df0591565a94b531b
+        tag: v1.3.0
+        commit: 4cfc2f004af63d7ef4ab7969c4e2671493ca75c5
         x-checker-data:
           type: git
           tag-pattern: ^v([\d.]+)$
